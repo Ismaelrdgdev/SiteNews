@@ -1,0 +1,22 @@
+.header{
+    color: #A6F750;
+    display: flex;
+    justify-content: center;
+    height: 200px;
+    max-width: 1240px;
+    margin: 0 auto;
+
+    div{
+        
+        width: 100%;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        background-color: #0F1216;
+
+        h1{
+            font-size: 5rem;
+            color: white;
+        }
+    }
+}

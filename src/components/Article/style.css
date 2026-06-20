@@ -1,0 +1,29 @@
+#article{
+    display: flex ;
+    gap: 1rem;
+    margin-bottom: 1rem;
+}
+
+#article .article-info h2{
+    font-size: 30px;
+    font-weight: bold;
+}
+
+#article .article-info a{
+    text-decoration: none;
+    color: white;
+}
+
+#article .article-info h3{
+    color: red;
+}
+
+#article .article-info p{
+    color: #A6F750;
+}
+
+#article img{
+    border-radius: 10px;
+}
+
+

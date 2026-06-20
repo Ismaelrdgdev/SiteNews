@@ -1,0 +1,21 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body{
+    background-color: #181C23;
+}
+
+body, textarea, input, button, section, main, footer{
+    font-family: "Cairo", sans-serif;
+}
+
+section#articles{
+    margin: 0 auto; 
+    max-width: 1240px;
+    padding: 0 2rem;
+    background-color: #0F1216;
+    color: white;
+}
